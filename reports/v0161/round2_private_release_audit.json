@@ -1,0 +1,26 @@
+{
+  "version": "0.16.1",
+  "team": "Sunflower",
+  "email": "duongnguyen7325@gmail.com",
+  "member": "Nguyễn Phúc Đăng Dương",
+  "agent_import_path": "vnpt_harness.harbor_agent:VNPTBuilderHarborAgent",
+  "image_name": "vnpt-builder-harness:v0.16.1",
+  "platform": "linux/amd64",
+  "workdir": "/harness",
+  "source_hash": "694b2b2b92157006fd507b279c5b314b9a56ead7f55e68c85152709011f99673",
+  "package_files": 63,
+  "image_tar_gz": {
+    "path": "C:\\project\\VNPT_AI\\vnpt-builder-harness\\build\\round2_private_deliverables\\image.tar.gz",
+    "bytes": 654445543,
+    "mib": 624.13,
+    "sha256": "a885f0f4b596ef386051e24023e5562d7da999de6efcd8d7bfe5e01b6b4d18c2",
+    "images_count": 1
+  },
+  "code_zip": {
+    "path": "C:\\project\\VNPT_AI\\vnpt-builder-harness\\build\\round2_private_deliverables\\code.zip",
+    "bytes": 4348625,
+    "mib": 4.15,
+    "sha256": "44b1a58f08efd0f6926f620fca8f3cf684edcb7d8e3081af79176585529c9dec",
+    "entries": 68
+  }
+}

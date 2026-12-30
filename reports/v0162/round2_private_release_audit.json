@@ -1,0 +1,20 @@
+{
+  "version": "0.16.2",
+  "source_hash": "961eca1d36b8a9c7",
+  "vnpt_harness_files": 63,
+  "code_zip_files": 68,
+  "code_zip_bytes": 4359317,
+  "code_zip_mib": 4.16,
+  "code_zip_sha256": "ad4f647a2a7a4368c844a6c8012a502b5252f8d36b8700f298bac2edd5573696",
+  "image_tar_gz_bytes": 654479065,
+  "image_tar_gz_mib": 624.16,
+  "image_tar_gz_sha256": "7ee33489f7d16c00c0c81cd8c89e7b683679236e6758a6ebf20c699e1392227d",
+  "image_manifest_count": 1,
+  "image_repo_tags": [
+    "vnpt-builder-harness:v0.16.2"
+  ],
+  "pdf_pages": 4,
+  "pytest_passed": "437/437",
+  "ruff_errors": 0,
+  "v0161_safe_backup_untouched": true
+}
